@@ -1,36 +1,67 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Yellowstone Health Clinic (黃石健康診所) - Official Website
 
-## Getting Started
+This is the official PWA-ready website for **Yellowstone Health Clinic (黃石健康診所)**, a high-end rehabilitation and physical therapy center located in Banqiao, New Taipei City.
 
-First, run the development server:
+## 🏥 Project Overview
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+The website serves as the digital front door for the clinic, which is currently in the preparation phase (Grand Opening Late 2025). It features a premium, trustworthy design ("Warm Amber" & "Professional Teal") and provides essential information about services, the medical team, and appointment procedures.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Key Features
+*   **High-End Visual Identity**: Custom-generated assets (Hero, Logo, Spirit Background) reflecting the "Yellowstone" brand spirit.
+*   **Progressive Web App (PWA)**: Fully configured with `next-pwa` for installability and offline support.
+*   **Responsive Design**: Mobile-first approach using Tailwind CSS.
+*   **Real-World Data**: Accurate address and service information based on actual clinic planning (Physical Therapy, Speech Therapy, etc.).
+*   **Recruitment Focus**: Currently features a "Team Assembling" section to align with the clinic's pre-opening status.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🛠 Tech Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+*   **Framework**: [Next.js 14](https://nextjs.org/) (App Router)
+*   **Styling**: [Tailwind CSS](https://tailwindcss.com/)
+*   **Icons**: [Lucide React](https://lucide.dev/)
+*   **PWA**: [next-pwa](https://github.com/shadowwalker/next-pwa)
+*   **Language**: TypeScript
 
-## Learn More
+## 🚀 Getting Started
 
-To learn more about Next.js, take a look at the following resources:
+### Prerequisites
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+*   Node.js 18+
+*   npm or yarn
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Installation
 
-## Deploy on Vercel
+1.  Clone the repository:
+    ```bash
+    git clone https://github.com/YOUR_USERNAME/yellowstone-clinic.git
+    cd yellowstone-clinic
+    ```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+2.  Install dependencies:
+    ```bash
+    npm install
+    # or
+    yarn install
+    ```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+3.  Run the development server:
+    ```bash
+    npm run dev -- --webpack
+    ```
+    *(Note: We use `--webpack` flag for specific compatibility with next-pwa in this setup)*
+
+4.  Open [http://localhost:3000](http://localhost:3000) with your browser.
+
+## 📂 Project Structure
+
+*   `/app`: Next.js App Router pages and layouts.
+*   `/public`: Static assets including PWA icons and generated images.
+*   `/scripts`: Automation scripts (e.g., `setup-assets.mjs` for downloading updated assets).
+
+## 🎨 Design System
+
+*   **Primary Color (Teal)**: `#0F766E` (Professionalism, Trust)
+*   **Secondary Color (Amber)**: `#F59E0B` (Warmth, Energy, Yellowstone Spirit)
+
+## 📄 License
+
+This project is proprietary software for Yellowstone Health Clinic.
