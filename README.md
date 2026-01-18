@@ -1,67 +1,78 @@
-# Yellowstone Health Clinic (黃石健康診所) - Official Website
+# 黃石健康診所 (Yellowstone Health Clinic) - 官方網站
 
-This is the official PWA-ready website for **Yellowstone Health Clinic (黃石健康診所)**, a high-end rehabilitation and physical therapy center located in Banqiao, New Taipei City.
+![Hero Main](assets/screenshots/hero_main_1768742092211.png)
 
-## 🏥 Project Overview
+> **守護您的健康，從心出發。板橋最專業的復健與物理治療中心。**
 
-The website serves as the digital front door for the clinic, which is currently in the preparation phase (Grand Opening Late 2025). It features a premium, trustworthy design ("Warm Amber" & "Professional Teal") and provides essential information about services, the medical team, and appointment procedures.
+這是一個專為即使將開幕的 **「黃石健康診所」** 打造的現代化 PWA 官網。座落於新北市板橋黃石市場新建大樓，我們致力於提供溫暖、專業且高隱私的復健醫療服務。
 
-### Key Features
-*   **High-End Visual Identity**: Custom-generated assets (Hero, Logo, Spirit Background) reflecting the "Yellowstone" brand spirit.
-*   **Progressive Web App (PWA)**: Fully configured with `next-pwa` for installability and offline support.
-*   **Responsive Design**: Mobile-first approach using Tailwind CSS.
-*   **Real-World Data**: Accurate address and service information based on actual clinic planning (Physical Therapy, Speech Therapy, etc.).
-*   **Recruitment Focus**: Currently features a "Team Assembling" section to align with the clinic's pre-opening status.
+## 🌟 專案特色 (Project Features)
 
-## 🛠 Tech Stack
+- **🏥 頂級醫療形象**：
+  融合 **「溫暖琥珀 (Warm Amber)」** 與 **「專業青綠 (Professional Teal)」** 的品牌色系，傳遞出既專業又充滿關懷的醫療氛圍。
 
-*   **Framework**: [Next.js 14](https://nextjs.org/) (App Router)
-*   **Styling**: [Tailwind CSS](https://tailwindcss.com/)
-*   **Icons**: [Lucide React](https://lucide.dev/)
-*   **PWA**: [next-pwa](https://github.com/shadowwalker/next-pwa)
-*   **Language**: TypeScript
+- **📱 PWA 隨身健康管家**：
+  支援 **漸進式網頁應用 (PWA)**。病患可將診所官網安裝於手機，未來可直接透過 App 預約掛號、查詢看診進度（模擬功能）。
 
-## 🚀 Getting Started
+- **🧑‍⚕️ 真實醫療場景模擬**：
+  網站內容根據真實診所籌備規劃，包含 **物理治療 (Physical Therapy)**、**語言治療 (Speech Therapy)** 等專科介紹，並預留了醫師團隊的展示空間。
 
-### Prerequisites
+- **⚡ 高效能與 SEO 優化**：
+  採用 **Next.js 16** 架構，確保頁面載入極快，方便年長者或行動網路使用者流暢瀏覽。
 
-*   Node.js 18+
-*   npm or yarn
+## 📸 畫面預覽 (Gallery)
 
-### Installation
+### 👨‍⚕️ 專業醫療團隊
+展示醫師與治療師的專業背景，建立醫病信賴感。
+![Medical Team](assets/screenshots/medical_team_1768742102273.png)
 
-1.  Clone the repository:
-    ```bash
-    git clone https://github.com/YOUR_USERNAME/yellowstone-clinic.git
-    cd yellowstone-clinic
-    ```
+### 🩺 核心服務項目
+清晰列出復健科、骨科等服務範疇，資訊透明。
+![Services Grid](assets/screenshots/services_grid_1768742110410.png)
 
-2.  Install dependencies:
-    ```bash
-    npm install
-    # or
-    yarn install
-    ```
+### 📞 預約與聯絡
+直覺的頁尾設計，整合電話、地圖與看診時間，方便病患聯繫。
+![Footer Info](assets/screenshots/footer_info_1768742119659.png)
 
-3.  Run the development server:
-    ```bash
-    npm run dev -- --webpack
-    ```
-    *(Note: We use `--webpack` flag for specific compatibility with next-pwa in this setup)*
+## 🚀 改善了什麼？ (Improvements)
 
-4.  Open [http://localhost:3000](http://localhost:3000) with your browser.
+相較於傳統診所網站，我們實現了：
 
-## 📂 Project Structure
+1.  **使用者體驗 (UX) 升級**：捨棄傳統全是文字的排版，改以圖像化、卡片式呈現，讓資訊更容易閱讀。
+2.  **品牌識別度**：從 Logo 到 UI 介面統一的視覺語彙，強化「黃石」在地的品牌記憶點。
+3.  **預約轉化優化**：在頁面右上角與各個段落皆設有顯眼的「預約諮詢」按鈕，引導病患採取行動。
 
-*   `/app`: Next.js App Router pages and layouts.
-*   `/public`: Static assets including PWA icons and generated images.
-*   `/scripts`: Automation scripts (e.g., `setup-assets.mjs` for downloading updated assets).
+## 🛠️ 技術堆疊 (Tech Stack)
 
-## 🎨 Design System
+- **框架**: [Next.js 16](https://nextjs.org/) (App Router)
+- **樣式**: [Tailwind CSS v4](https://tailwindcss.com/)
+- **PWA**: `next-pwa` (離線支援與安裝功能)
+- **圖標**: Lucide React
 
-*   **Primary Color (Teal)**: `#0F766E` (Professionalism, Trust)
-*   **Secondary Color (Amber)**: `#F59E0B` (Warmth, Energy, Yellowstone Spirit)
+## 🏁 快速開始 (Quick Start)
 
-## 📄 License
+```bash
+# 1. 下載專案
+git clone https://github.com/michaelbothsieh-crypto/yellowstone-clinic.git
 
-This project is proprietary software for Yellowstone Health Clinic.
+# 2. 進入目錄
+cd yellowstone-clinic
+
+# 3. 安裝套件
+npm install
+
+# 4. 啟動開發伺服器
+npm run dev -- --webpack
+# 注意：本專案因 PWA 套件相容性，需加上 --webpack 參數
+```
+
+瀏覽器打開 [http://localhost:3000](http://localhost:3000) 即可看到畫面。
+
+## 📞 聯絡我們
+
+**板橋黃石健康診所**
+*   **地址**: 新北市板橋區黃石市場新建大樓 5 樓 (近捷運府中站)
+*   **預約專線**: 02-2249-0088
+
+---
+*Serving the Banqiao Community with Heart.*

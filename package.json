@@ -1,6 +1,7 @@
 {
   "name": "yellowstone-clinic",
   "version": "0.1.0",
+  "description": "黃石健康診所官方網站 - 位於新北板橋的現代化復健與物理治療中心 PWA 平台。",
   "private": true,
   "scripts": {
     "dev": "next dev",
